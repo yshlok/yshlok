@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111722" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0f6fc" />
+      <stop offset="100%" stop-color="#79c0ff" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0.18" cy="0.2" r="0.45">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0.88" cy="0.25" r="0.4">
+      <stop offset="0%" stop-color="#bc8cff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#bc8cff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="268" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Subtle Studio Grid -->
+    <rect x="1" y="1" width="898" height="268" rx="14" fill="url(#bg)" />
+    <rect x="1" y="1" width="898" height="268" fill="url(#grid)" />
+    <rect x="1" y="1" width="898" height="268" fill="url(#glowLeft)" />
+    <rect x="1" y="1" width="898" height="268" fill="url(#glowRight)" />
+
+    <!-- Top Window Bar -->
+    <line x1="1" y1="38" x2="899" y2="38" stroke="#21262d" stroke-width="1" />
+    <circle cx="24" cy="19" r="5" fill="#ff5f56" opacity="0.85" />
+    <circle cx="42" cy="19" r="5" fill="#ffbd2e" opacity="0.85" />
+    <circle cx="60" cy="19" r="5" fill="#27c93f" opacity="0.85" />
+
+    <text x="450" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.5">
+      yshlok // vault.prproj
+    </text>
+
+    <circle cx="812" cy="19" r="3.5" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="822" y="23" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      60 FPS
+    </text>
+
+    <!-- Hero Title & Tagline -->
+    <text x="32" y="88" fill="url(#titleGrad)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8">
+      shlok.
+    </text>
+    <text x="34" y="114" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+      apps · backend · edits — no fluff, just a place to dump builds.
+    </text>
+
+    <!-- Animated Audio Beat Visualizer (Top Right) -->
+    <g transform="translate(716, 62)">
+      <rect x="0"   y="16" width="5" height="24" rx="2.5" fill="#58a6ff" opacity="0.75">
+        <animate attributeName="height" values="14;38;18;32;14" dur="1.1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="26;2;22;8;26" dur="1.1s" repeatCount="indefinite" />
+      </rect>
+      <rect x="12"  y="8"  width="5" height="32" rx="2.5" fill="#79c0ff" opacity="0.85">
+        <animate attributeName="height" values="34;12;40;16;34" dur="0.95s" repeatCount="indefinite" />
+        <animate attributeName="y" values="6;28;0;24;6" dur="0.95s" repeatCount="indefinite" />
+      </rect>
+      <rect x="24"  y="12" width="5" height="28" rx="2.5" fill="#a5d6ff" opacity="0.85">
+        <animate attributeName="height" values="20;42;14;30;20" dur="1.25s" repeatCount="indefinite" />
+        <animate attributeName="y" values="20;0;26;10;20" dur="1.25s" repeatCount="indefinite" />
+      </rect>
+      <rect x="36"  y="4"  width="5" height="36" rx="2.5" fill="#d2a8ff" opacity="0.9">
+        <animate attributeName="height" values="38;18;34;10;38" dur="1.05s" repeatCount="indefinite" />
+        <animate attributeName="y" values="2;22;6;30;2" dur="1.05s" repeatCount="indefinite" />
+      </rect>
+      <rect x="48"  y="14" width="5" height="26" rx="2.5" fill="#bc8cff" opacity="0.85">
+        <animate attributeName="height" values="16;36;22;40;16" dur="0.9s" repeatCount="indefinite" />
+        <animate attributeName="y" values="24;4;18;0;24" dur="0.9s" repeatCount="indefinite" />
+      </rect>
+      <rect x="60"  y="10" width="5" height="30" rx="2.5" fill="#f778ba" opacity="0.85">
+        <animate attributeName="height" values="30;14;38;20;30" dur="1.2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="10;26;2;20;10" dur="1.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="72"  y="18" width="5" height="22" rx="2.5" fill="#ff7b72" opacity="0.8">
+        <animate attributeName="height" values="12;32;16;36;12" dur="1.0s" repeatCount="indefinite" />
+        <animate attributeName="y" values="28;8;24;4;28" dur="1.0s" repeatCount="indefinite" />
+      </rect>
+      <rect x="84"  y="6"  width="5" height="34" rx="2.5" fill="#bc8cff" opacity="0.85">
+        <animate attributeName="height" values="36;16;28;12;36" dur="1.15s" repeatCount="indefinite" />
+        <animate attributeName="y" values="4;24;12;28;4" dur="1.15s" repeatCount="indefinite" />
+      </rect>
+      <rect x="96"  y="15" width="5" height="25" rx="2.5" fill="#79c0ff" opacity="0.8">
+        <animate attributeName="height" values="22;38;12;28;22" dur="0.88s" repeatCount="indefinite" />
+        <animate attributeName="y" values="18;2;28;12;18" dur="0.88s" repeatCount="indefinite" />
+      </rect>
+      <rect x="108" y="11" width="5" height="29" rx="2.5" fill="#58a6ff" opacity="0.75">
+        <animate attributeName="height" values="28;12;34;16;28" dur="1.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="12;28;6;24;12" dur="1.3s" repeatCount="indefinite" />
+      </rect>
+      <rect x="120" y="20" width="5" height="20" rx="2.5" fill="#3fb950" opacity="0.75">
+        <animate attributeName="height" values="14;28;18;34;14" dur="1.08s" repeatCount="indefinite" />
+        <animate attributeName="y" values="26;12;22;6;26" dur="1.08s" repeatCount="indefinite" />
+      </rect>
+      <rect x="132" y="16" width="5" height="24" rx="2.5" fill="#56d364" opacity="0.7">
+        <animate attributeName="height" values="24;10;30;14;24" dur="1.18s" repeatCount="indefinite" />
+        <animate attributeName="y" values="16;30;10;26;16" dur="1.18s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- NLE Timeline Panel -->
+    <rect x="24" y="138" width="852" height="112" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <line x1="92" y1="138" x2="92" y2="250" stroke="#21262d" stroke-width="1" />
+    <line x1="24" y1="156" x2="876" y2="156" stroke="#21262d" stroke-width="1" />
+
+    <!-- Track Labels -->
+    <text x="58" y="177" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">V2</text>
+    <text x="58" y="206" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">V1</text>
+    <text x="58" y="235" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">A1</text>
+
+    <!-- Timecode Ruler -->
+    <g fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
+      <text x="110" y="150">00:00</text>
+      <text x="290" y="150">00:08</text>
+      <text x="470" y="150">00:16</text>
+      <text x="650" y="150">00:24</text>
+      <text x="822" y="150">00:32</text>
+    </g>
+
+    <!-- Track V2 Clips (Flutter & UI) -->
+    <rect x="110" y="162" width="210" height="22" rx="5" fill="#1f6feb" fill-opacity="0.24" stroke="#388bfd" stroke-opacity="0.5" />
+    <text x="122" y="177" fill="#a5d6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">flutter_builds.dart</text>
+
+    <rect x="330" y="162" width="165" height="22" rx="5" fill="#1f6feb" fill-opacity="0.24" stroke="#388bfd" stroke-opacity="0.5" />
+    <text x="342" y="177" fill="#a5d6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">smooth_ui_motion</text>
+
+    <rect x="555" y="162" width="285" height="22" rx="5" fill="#1f6feb" fill-opacity="0.24" stroke="#388bfd" stroke-opacity="0.5" />
+    <text x="567" y="177" fill="#a5d6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">creative_experiments_v3</text>
+
+    <!-- Track V1 Clips (Backend & Infra) -->
+    <rect x="145" y="191" width="210" height="22" rx="5" fill="#238636" fill-opacity="0.24" stroke="#3fb950" stroke-opacity="0.5" />
+    <text x="157" y="206" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">node_express_api.js</text>
+
+    <rect x="365" y="191" width="195" height="22" rx="5" fill="#238636" fill-opacity="0.24" stroke="#3fb950" stroke-opacity="0.5" />
+    <text x="377" y="206" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">mongo_docker_setup</text>
+
+    <rect x="580" y="191" width="240" height="22" rx="5" fill="#238636" fill-opacity="0.24" stroke="#3fb950" stroke-opacity="0.5" />
+    <text x="592" y="206" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">ship_it_anyway.sh</text>
+
+    <!-- Track A1 Clip (Audio / On Beat) -->
+    <rect x="110" y="220" width="740" height="22" rx="5" fill="#8957e5" fill-opacity="0.22" stroke="#bc8cff" stroke-opacity="0.45" />
+    <text x="122" y="235" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">clean_and_on_beat.wav</text>
+    <path d="M 300 231 L 310 225 L 320 237 L 330 227 L 340 235 L 350 224 L 360 238 L 370 228 L 380 233 L 390 225 L 400 236 L 410 226 L 420 235 L 430 224 L 440 237 L 450 228 L 460 234 L 470 226 L 480 236 L 490 225 L 500 235 L 510 227 L 520 234 L 530 225 L 540 237 L 550 226 L 560 235 L 570 228 L 580 236 L 590 225 L 600 235 L 610 226 L 620 237 L 630 227 L 640 234 L 650 225 L 660 236 L 670 227 L 680 235 L 690 225 L 700 237 L 710 226 L 720 234 L 730 227 L 740 236 L 750 225 L 760 235 L 770 228 L 780 234 L 790 226 L 800 236 L 810 228 L 820 233 L 830 227" stroke="#d2a8ff" stroke-opacity="0.4" stroke-width="1.2" fill="none" />
+
+    <!-- Animated Playhead -->
+    <g>
+      <polygon points="105,140 115,140 110,147" fill="#ff7b72" />
+      <line x1="110" y1="146" x2="110" y2="246" stroke="#ff7b72" stroke-width="1.5" opacity="0.9" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="730 0" dur="9s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="1" y="1" width="898" height="268" rx="14" stroke="#30363d" stroke-width="1.5" />
+</svg>
