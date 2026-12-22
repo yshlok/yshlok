@@ -4,12 +4,12 @@
 
 ```bash
 $ whoami
-shlok — turning ideas into apps that feel effortless.
+shlok — building windows editing software & apps that feel effortless.
 
-$ ls ~/vault
+$ tree ~/dump
+├── win-edit/    # windows tools & utilities for video editors
 ├── flutter/     # mobile builds & clean UI experiments
 ├── backend/     # node.js, APIs & late-night plumbing
-├── timeline/    # after effects, premiere & cuts on beat
 └── graveyard/   # half-finished ideas i refuse to delete
 ```
 
